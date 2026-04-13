@@ -1,0 +1,131 @@
+body {
+    font-family: arial, sans-serif; 
+    background: #0d1b2a; 
+    padding: 20px;
+} 
+
+.heider {
+    /*box-shadow: 30px 0px 40px rgb(196, 196, 196), -30px 0px 40px rgb(196, 196, 196);*/ 
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.8); 
+    margin: auto;
+    max-width: 900px;
+    width: 850px; 
+    display: flex;
+    background: #ffffff;  
+    overflow: hidden; 
+    border-radius: 10px;
+} 
+
+.left {
+    width: 35%; 
+    padding: 20px;
+    background: #e0e6ed;
+    float: left;
+    margin-bottom: 10px;
+} 
+
+.PH {
+    width: 100%;
+    border: 1px solid black;
+    /*height: 270px; */
+    margin-bottom: 15px;
+} 
+
+.left h2 {
+    border-bottom: 1px solid #1b263b;
+    color: #0d1b2a; 
+    padding-bottom: 5px; 
+    letter-spacing: 2px;
+    margin-top: 25px;
+} 
+
+.left p, .left li {
+    color: #1b263b;
+    font-size: 15px;
+}
+
+.right {
+    width: 65%; 
+    padding: 25px;
+}
+
+.right h1 {
+    color: #0d1b2a; 
+    padding-bottom: 0;
+} 
+
+.right h2 {
+    border-bottom: 2px solid #1b263b;
+    color: #1b263b; 
+    padding-bottom: 5px; 
+    letter-spacing: 2px;
+    margin-top: 25px;
+} 
+
+.right h3 {
+    color: #1b263b;
+    letter-spacing: 2px; 
+    margin-top: 5px;
+} 
+.right h3 {
+    color: #1b263b;
+    font-size: 19px; 
+    margin-bottom: 5px;
+} 
+
+.info {
+    width: 20px;
+    height: 20px;
+}  
+
+.Pro {
+    margin: 20px 0;
+    color: #333333;
+}
+
+ul  {
+    padding-left: 20px; 
+} 
+
+.Date {
+    font-style: italic;
+    color: #555555;
+} 
+
+/* Responsivité */ 
+@media screen and (max-width: 775px) { 
+    .heider {
+        flex-direction: column;
+        width: 100%;
+    }  
+
+    .left, .right {
+        width: 100%;
+    } 
+
+    .PH {
+        width: 60%; 
+        display: block; 
+        margin: 0 auto 15px auto; 
+    } 
+
+    .right h1 {
+        text-align: center;
+    } 
+
+    .right h3 {
+        text-align: center;
+    }
+    
+} 
+
+/*@media screen and (max-width: 480px) { 
+    body {
+        font-size: 14px; 
+    } 
+
+    .PH {
+        width: 80%;
+    }
+    
+}
